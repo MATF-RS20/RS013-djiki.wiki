@@ -1,1 +1,1 @@
-Welcome to the RS013-djiki wiki!
+Ovde će biti postavljani nedeljni izveštaji. :nerd_face:
