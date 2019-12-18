@@ -1,4 +1,4 @@
-# Izveštaj posle prve nedelje :nerd_face: 
+# Izveštaj posle druge nedelje :nerd_face: 
 
 ## Šta je urađeno:
 - Završena je implementacija korisničkog interfejsa za definisanje grafa crtanjem
